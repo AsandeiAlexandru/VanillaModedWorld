@@ -24,6 +24,7 @@ SMODS.Joker {
     rarity = 2, -- 1: Common, 2: Uncommon, 3: Rare, 4: Legendary
     cost = 6,
     blueprint_compat = false,
+    eternal_compat = false,
     atlas = "fortune_cookie",
     pos = { x = 0, y = 0 },
     calculate = function(self, card, context)

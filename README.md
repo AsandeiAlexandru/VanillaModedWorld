@@ -23,14 +23,14 @@
 - [📦 Requirements & Dependencies](#-requirements--dependencies)
 - [📥 Installation Guide](#-installation-guide)
 - [🃏 Implemented Content](#-implemented-content)
-  - [🃏 Jokers (40)](#-jokers)
-  - [🔮 Tarot Cards (3)](#-tarot-cards)
-  - [👻 Spectral Cards (2)](#-spectral-cards)
+  - [🃏 Jokers](#-jokers)
+  - [🔮 Tarot Cards](#-tarot-cards)
+  - [👻 Spectral Cards](#-spectral-cards)
   - [🖐️ Poker Hands & 🪐 Planets](#️-poker-hands--planets)
-  - [🎟️ Vouchers (2)](#️-vouchers)
+  - [🎟️ Vouchers](#-vouchers)
   - [🎴 Decks & Sleeves](#-decks--sleeves)
 - [🤝 Compatibility](#-compatibility)
-- [🛠️ Contributing & Roadmap](#️-contributing--roadmap)
+- [🛠️ Contributing & Feedback](#️-contributing--feedback)
 
 ---
 
@@ -84,7 +84,7 @@
 ### 🃏 Jokers
 
 <details open>
-<summary><b>Click to show/hide the Joker Gallery (40 Jokers)</b></summary>
+<summary><b>Click to show/hide the Joker Gallery</b></summary>
 
 | Sprite | Name | Rarity | Cost | Effect Summary |
 | :---: | :--- | :---: | :---: | :--- |
@@ -124,10 +124,13 @@
 | <img src="assets/2x/j_taxi_driver.png" width="60" alt="Taxi Driver" /> | **Taxi Driver** | `Rare` | $8 | Earn **$1** for each **scoring card** when hand is scored. |
 | <img src="assets/2x/j_river.png" width="60" alt="River" /> | **River** | `Rare` | $8 | Adds the **Chips** and **Mult** of the poker hand currently held in hand to scoring. |
 | <img src="assets/2x/j_doubler.png" width="60" alt="Doubler" /> | **Doubler** | `Rare` | $8 | When **sold**, doubles all numerical values of a random owned Joker. |
-| <img src="assets/2x/j_burnt_offering.png" width="60" alt="Burnt Offering" /> | **Burnt Offering** | `Rare` | $8 | Destroys **1 random card** from 1st played hand of round and creates a random **Tarot**. |
+| <img src="assets/2x/j_burnt_offering.png" width="60" alt="Burnt Offering" /> | **Burnt Offering** | `Common` | $5 | Destroys **1 random card** from 1st played hand of round and creates a random **Tarot**. |
 | <img src="assets/2x/j_the_scythe.png" width="60" alt="The Scythe" /> | **The Scythe** | `Rare` | $8 | If 1st hand has 3 cards, destroys 2 side cards & creates a permanent copy of middle card. |
+| <img src="assets/2x/j_rent_collector.png" width="60" alt="Rent Collector" /> | **Rent Collector** | `Rare` | $8 | **+2 Joker slots**, **-$10** at end of round. |
 | <img src="assets/2x/j_stanczyk_preview.png" width="60" alt="Stańczyk" /> | **Stańczyk** | `Legendary` | $20 | When Boss Blind is defeated, creates a **Negative + Eternal + Rental** copy of another owned Joker. |
 | <img src="assets/2x/j_sommers_preview.png" width="60" alt="Sommers" /> | **Sommers** | `Legendary` | $20 | Discarded **Blue Seals** permanently grant **+20 Chips**; discarded **Red Seals** grant **+X0.25 Mult**. |
+| <img src="assets/2x/j_cocoa_bean.png" width="60" alt="Cocoa Bean" /> | **Cocoa Bean** | `Uncommon` | $6 | **+4 Discards**, loses **-1 Discard** every round played *(Food)*. |
+| <img src="assets/2x/j_vanilla_bean.png" width="60" alt="Vanilla Bean" /> | **Vanilla Bean** | `Uncommon` | $6 | **+3 Hands**, loses **-1 Hand** every round played *(Food)*. |
 
 </details>
 
@@ -149,6 +152,7 @@
 | :---: | :--- | :---: | :--- |
 | <img src="assets/2x/c_phantasm.png" width="60" alt="Phantasm" /> | **Phantasm** | $4 | Removes all **debuffs** from cards currently held in hand. Protects them from being re-debuffed during the round. *(Appears in shops; never spawns inside booster packs)*. |
 | <img src="assets/2x/c_pact.png" width="60" alt="Pact" /> | **Pact** | $4 | Add **Eternal** to a random eligible Joker, gain **$25**. Cleanses *Perishable* if present. |
+| <img src="assets/2x/c_crucible.png" width="60" alt="Crucible" /> | **Crucible** | $4 | Select up to **3 cards**, remove their **Editions** and earn **$6** for each. |
 
 ---
 

@@ -20,6 +20,7 @@ SMODS.Joker {
     rarity = 3, -- 1: Common, 2: Uncommon, 3: Rare, 4: Legendary
     cost = 8,
     blueprint_compat = false,
+    eternal_compat = false,
     atlas = "doubler",
     pos = { x = 0, y = 0 },
     calculate = function(self, card, context)

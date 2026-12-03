@@ -51,19 +51,19 @@ SMODS.Joker {
                 end
             }))
 
-            card_eval_status_text(card, 'extra', nil, nil, nil, {
+            card_eval_status_text(context.blueprint_card or card, 'extra', nil, nil, nil, {
                 message = "Reaped!",
                 colour = G.C.DARK_EDITION
             })
         end
 
-        -- Destroy outer cards during scoring
-        if context.destroying_card and not context.blueprint then
-            if card.ability.scythe_left and context.destroying_card == card.ability.scythe_left then
+        -- Destroy outer cards during scoring (works for both scoring and unscored cards)
+        if context.destroy_card and not context.blueprint then
+            if card.ability.scythe_left and context.destroy_card == card.ability.scythe_left then
                 card.ability.left_destroyed = true
                 return true
             end
-            if card.ability.scythe_right and context.destroying_card == card.ability.scythe_right then
+            if card.ability.scythe_right and context.destroy_card == card.ability.scythe_right then
                 card.ability.right_destroyed = true
                 return true
             end

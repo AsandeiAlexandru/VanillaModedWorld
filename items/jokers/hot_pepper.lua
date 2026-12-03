@@ -24,6 +24,7 @@ SMODS.Joker {
     rarity = 1, -- 1: Common, 2: Uncommon, 3: Rare, 4: Legendary
     cost = 4,
     blueprint_compat = true,
+    eternal_compat = false,
     atlas = "hot_pepper",
     pos = { x = 0, y = 0 },
     loc_vars = function(self, info_queue, card)

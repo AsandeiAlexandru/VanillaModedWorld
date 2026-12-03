@@ -72,7 +72,7 @@ SMODS.Joker {
                             local card_tarot = create_card('Tarot', G.consumeables, nil, nil, nil, nil, nil, 'st_tab')
                             card_tarot:add_to_deck()
                             G.consumeables:emplace(card_tarot)
-                            G.GAME.consumeable_buffer = 0
+                            G.GAME.consumeable_buffer = math.max(0, (G.GAME.consumeable_buffer or 1) - 1)
                             return true
                         end)
                     }))
@@ -107,8 +107,8 @@ SMODS.Joker {
                                 local card_planet = create_card(card_type, G.consumeables, nil, nil, nil, nil, _planet, 'st_tab_blu')
                                 card_planet:add_to_deck()
                                 G.consumeables:emplace(card_planet)
-                                G.GAME.consumeable_buffer = 0
                             end
+                            G.GAME.consumeable_buffer = math.max(0, (G.GAME.consumeable_buffer or 1) - 1)
                             return true
                         end)
                     }))

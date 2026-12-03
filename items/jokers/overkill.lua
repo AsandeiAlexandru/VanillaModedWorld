@@ -73,7 +73,7 @@ SMODS.Joker {
                             local spectral = create_card('Spectral', G.consumeables, nil, nil, nil, nil, nil, 'overkill')
                             spectral:add_to_deck()
                             G.consumeables:emplace(spectral)
-                            G.GAME.consumeable_buffer = 0
+                            G.GAME.consumeable_buffer = math.max(0, (G.GAME.consumeable_buffer or 1) - 1)
                             return true
                         end
                     }))

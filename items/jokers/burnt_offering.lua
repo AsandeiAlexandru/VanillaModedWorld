@@ -1,4 +1,4 @@
---- Burnt Offering (Rare Joker)
+--- Burnt Offering (Common Joker)
 --- Each round, destroys a random playing card from the first hand played
 --- and creates a random Tarot card.
 
@@ -20,8 +20,8 @@ SMODS.Joker {
             "{C:inactive}(Must have room){}"
         }
     },
-    rarity = 3, -- 1: Common, 2: Uncommon, 3: Rare, 4: Legendary
-    cost = 8,
+    rarity = 1, -- 1: Common, 2: Uncommon, 3: Rare, 4: Legendary
+    cost = 5,
     blueprint_compat = false,
     atlas = "burnt_offering",
     pos = { x = 0, y = 0 },
@@ -33,9 +33,9 @@ SMODS.Joker {
             end
         end
 
-        -- Destroy the chosen card and create a random Tarot card
-        if context.destroying_card and not context.blueprint then
-            if card.ability.chosen_card and context.destroying_card == card.ability.chosen_card and G.GAME.current_round.hands_played == 0 then
+        -- Destroy the chosen card (works for both scoring and unscored cards in full_hand) and create a random Tarot card
+        if context.destroy_card and not context.blueprint then
+            if card.ability.chosen_card and context.destroy_card == card.ability.chosen_card and G.GAME.current_round.hands_played == 0 then
                 card.ability.chosen_card = nil
 
                 if G.consumeables and G.consumeables.cards and G.consumeables.config and (#G.consumeables.cards + (G.GAME.consumeable_buffer or 0) < G.consumeables.config.card_limit) then
@@ -47,7 +47,7 @@ SMODS.Joker {
                             local tarot = create_card('Tarot', G.consumeables, nil, nil, nil, nil, nil, 'burnt_offering')
                             tarot:add_to_deck()
                             G.consumeables:emplace(tarot)
-                            G.GAME.consumeable_buffer = 0
+                            G.GAME.consumeable_buffer = math.max(0, (G.GAME.consumeable_buffer or 1) - 1)
                             return true
                         end
                     }))
