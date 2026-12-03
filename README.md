@@ -26,6 +26,7 @@
   - [🃏 Jokers](#-jokers)
   - [🔮 Tarot Cards](#-tarot-cards)
   - [👻 Spectral Cards](#-spectral-cards)
+  - [✨ Zodiac Cards, Astral Packs & Skip Tag](#-zodiac-cards-astral-packs--skip-tag)
   - [🖐️ Poker Hands & 🪐 Planets](#️-poker-hands--planets)
   - [🎟️ Vouchers](#-vouchers)
   - [🎴 Decks & Sleeves](#-decks--sleeves)
@@ -99,6 +100,7 @@
 | <img src="assets/2x/j_sticky_note.png" width="60" alt="Sticky Note" /> | **Sticky Note** | `Common` | $4 | Retriggers the **first card** held in hand **2 additional times**. |
 | <img src="assets/2x/j_camera.png" width="60" alt="Camera" /> | **Camera** | `Common` | $5 | First **numbered card** (2-10) held in hand gives **X2 Mult**. |
 | <img src="assets/2x/j_antivirus.png" width="60" alt="Antivirus" /> | **Antivirus** | `Common` | $4 | **+2 Chips** for each **unique card** in your full deck *(starts at +104 Chips for 52 distinct cards)*. |
+| <img src="assets/2x/j_burnt_offering.png" width="60" alt="Burnt Offering" /> | **Burnt Offering** | `Common` | $5 | Destroys **1 random card** from 1st played hand of round and creates a random **Tarot**. |
 | <img src="assets/2x/j_the_bell.png" width="60" alt="The Bell" /> | **The Bell** | `Uncommon` | $6 | Scoring cards are **retriggered** based on distance from margins *(Gaussian distribution up to +2)*. |
 | <img src="assets/2x/j_fortune_cookie.png" width="60" alt="Fortune Cookie" /> | **Fortune Cookie** | `Uncommon` | $6 | When **sold**, creates **1 Tarot** and **1 Spectral** card *(generates Spectral first if only 1 slot)*. |
 | <img src="assets/2x/j_wrong_schematics.png" width="60" alt="Wrong Schematics" /> | **Wrong Schematics** | `Uncommon` | $7 | **1 in 2 chance** to copy right Joker or left Joker; copies **both** if probability reaches 2 in 2. |
@@ -121,16 +123,16 @@
 | <img src="assets/2x/j_fickle_joker.png" width="60" alt="Fickle Joker" /> | **Fickle Joker** | `Uncommon` | $6 | Each **Heart** card held in hand has a **1 in 4 chance** to give **X1.5 Mult**. |
 | <img src="assets/2x/j_stoic_joker.png" width="60" alt="Stoic Joker" /> | **Stoic Joker** | `Uncommon` | $6 | Each **Spade** card held in hand gives **+25 Chips**. |
 | <img src="assets/2x/j_stubborn_joker.png" width="60" alt="Stubborn Joker" /> | **Stubborn Joker** | `Uncommon` | $6 | Each **Club** card held in hand gives **+4 Mult**. |
+| <img src="assets/2x/j_cocoa_bean.png" width="60" alt="Cocoa Bean" /> | **Cocoa Bean** | `Uncommon` | $6 | **+4 Discards**, loses **-1 Discard** every round played *(Food)*. |
+| <img src="assets/2x/j_vanilla_bean.png" width="60" alt="Vanilla Bean" /> | **Vanilla Bean** | `Uncommon` | $6 | **+3 Hands**, loses **-1 Hand** every round played *(Food)*. |
+| <img src="assets/2x/j_observatory.png" width="60" alt="Observatory" /> | **Observatory** | `Uncommon` | $6 | **Once per round**, creates a **Zodiac** card if played hand contains a scoring **Stone Card**, **Heart**, **Club**, **Diamond**, and **Spade**. |
 | <img src="assets/2x/j_taxi_driver.png" width="60" alt="Taxi Driver" /> | **Taxi Driver** | `Rare` | $8 | Earn **$1** for each **scoring card** when hand is scored. |
 | <img src="assets/2x/j_river.png" width="60" alt="River" /> | **River** | `Rare` | $8 | Adds the **Chips** and **Mult** of the poker hand currently held in hand to scoring. |
 | <img src="assets/2x/j_doubler.png" width="60" alt="Doubler" /> | **Doubler** | `Rare` | $8 | When **sold**, doubles all numerical values of a random owned Joker. |
-| <img src="assets/2x/j_burnt_offering.png" width="60" alt="Burnt Offering" /> | **Burnt Offering** | `Common` | $5 | Destroys **1 random card** from 1st played hand of round and creates a random **Tarot**. |
 | <img src="assets/2x/j_the_scythe.png" width="60" alt="The Scythe" /> | **The Scythe** | `Rare` | $8 | If 1st hand has 3 cards, destroys 2 side cards & creates a permanent copy of middle card. |
 | <img src="assets/2x/j_rent_collector.png" width="60" alt="Rent Collector" /> | **Rent Collector** | `Rare` | $8 | **+2 Joker slots**, **-$10** at end of round. |
 | <img src="assets/2x/j_stanczyk_preview.png" width="60" alt="Stańczyk" /> | **Stańczyk** | `Legendary` | $20 | When Boss Blind is defeated, creates a **Negative + Eternal + Rental** copy of another owned Joker. |
 | <img src="assets/2x/j_sommers_preview.png" width="60" alt="Sommers" /> | **Sommers** | `Legendary` | $20 | Discarded **Blue Seals** permanently grant **+20 Chips**; discarded **Red Seals** grant **+X0.25 Mult**. |
-| <img src="assets/2x/j_cocoa_bean.png" width="60" alt="Cocoa Bean" /> | **Cocoa Bean** | `Uncommon` | $6 | **+4 Discards**, loses **-1 Discard** every round played *(Food)*. |
-| <img src="assets/2x/j_vanilla_bean.png" width="60" alt="Vanilla Bean" /> | **Vanilla Bean** | `Uncommon` | $6 | **+3 Hands**, loses **-1 Hand** every round played *(Food)*. |
 
 </details>
 
@@ -153,6 +155,38 @@
 | <img src="assets/2x/c_phantasm.png" width="60" alt="Phantasm" /> | **Phantasm** | $4 | Removes all **debuffs** from cards currently held in hand. Protects them from being re-debuffed during the round. *(Appears in shops; never spawns inside booster packs)*. |
 | <img src="assets/2x/c_pact.png" width="60" alt="Pact" /> | **Pact** | $4 | Add **Eternal** to a random eligible Joker, gain **$25**. Cleanses *Perishable* if present. |
 | <img src="assets/2x/c_crucible.png" width="60" alt="Crucible" /> | **Crucible** | $4 | Select up to **3 cards**, remove their **Editions** and earn **$6** for each. |
+
+---
+
+### ✨ Zodiac Cards, Astral Packs & Skip Tag
+
+A new **Booster Pack–exclusive** consumable type (**Zodiac**) that permanently upgrades **Suits** for the rest of the run — *"Planets for Suits"*. Includes a live **Suits** tab inside **Run Info**.
+
+<details open>
+<summary><b>Click to show/hide the Zodiac Gallery</b></summary>
+
+| Sprite | Sign | Element & Suit | Permanent Stackable Effect *(per level)* |
+| :---: | :--- | :--- | :--- |
+| <img src="assets/2x/c_aries.png" width="60" alt="Aries" /> | **Aries** | 🔥 Fire *(Hearts)* | Each scored **Heart** gives **+4 Mult**. |
+| <img src="assets/2x/c_leo.png" width="60" alt="Leo" /> | **Leo** | 🔥 Fire *(Hearts)* | Each scored **Heart** gives **+5 Chips**. |
+| <img src="assets/2x/c_sagittarius.png" width="60" alt="Sagittarius" /> | **Sagittarius** | 🔥 Fire *(Hearts)* | Each scored **Heart** gives **X1.1 Mult** *(+X0.05 per additional level)*. |
+| <img src="assets/2x/c_scorpio.png" width="60" alt="Scorpio" /> | **Scorpio** | 💧 Water *(Clubs)* | Each scored **Club** gives **+3 Mult**. |
+| <img src="assets/2x/c_cancer.png" width="60" alt="Cancer" /> | **Cancer** | 💧 Water *(Clubs)* | Each scored **Club** gives **+10 Chips**. |
+| <img src="assets/2x/c_pisces.png" width="60" alt="Pisces" /> | **Pisces** | 💧 Water *(Clubs)* | Each scored **Club** gives **+5 Chips** and **+1 Mult**. |
+| <img src="assets/2x/c_libra.png" width="60" alt="Libra" /> | **Libra** | 💨 Air *(Diamonds)* | Each scored **Diamond** gives **+2 Mult**. |
+| <img src="assets/2x/c_gemini.png" width="60" alt="Gemini" /> | **Gemini** | 💨 Air *(Diamonds)* | Each scored **Diamond** gives **+15 Chips**. |
+| <img src="assets/2x/c_aquarius.png" width="60" alt="Aquarius" /> | **Aquarius** | 💨 Air *(Diamonds)* | **Last** scored **Diamond** each hand gives **+$1**. |
+| <img src="assets/2x/c_virgo.png" width="60" alt="Virgo" /> | **Virgo** | 🌿 Earth *(Spades)* | Each scored **Spade** gives **+1 Mult**. |
+| <img src="assets/2x/c_taurus.png" width="60" alt="Taurus" /> | **Taurus** | 🌿 Earth *(Spades)* | Each scored **Spade** gives **+20 Chips**. |
+| <img src="assets/2x/c_capricorn.png" width="60" alt="Capricorn" /> | **Capricorn** | 🌿 Earth *(Spades)* | **Spades held in hand** give **+10 Chips** and **+1 Mult**. |
+
+</details>
+
+| Sprite | Name | Type | Cost / Unlock | Effect Summary |
+| :---: | :--- | :---: | :---: | :--- |
+| <img src="assets/2x/p_astral_1.png" width="60" alt="Astral Pack" /> | **Astral Pack** | Booster Pack | $4 | Choose **1** of up to **3 Zodiac** cards to be used immediately. |
+| <img src="assets/2x/p_astral_mega_1.png" width="60" alt="Mega Astral Pack" /> | **Mega Astral Pack** | Booster Pack | $8 | Choose **2** of up to **5 Zodiac** cards to be used immediately. |
+| <img src="assets/2x/tag_astral.png" width="48" alt="Astral Tag" /> | **Astral Tag** | Skip Tag | Free *(Ante 2+)* | Skipping a Blind gives a free **Mega Astral Pack**. |
 
 ---
 
